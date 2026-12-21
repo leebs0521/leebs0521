@@ -14,19 +14,19 @@
 
 | 기간 | 소속 · 역할 | 내용 |
 | --- | --- | --- |
-| `2025.03 ~ 현재` | **THEPICT** · 백엔드 개발자 | 백엔드 서버 개발 및 운영 |
-| `2024.09 ~ 2024.12` | **프로그래머스 데브코스** · 수강생 | 클라우드 기반 백엔드 개발자 1기 수료, Spring Boot 기반 백엔드 개발 학습 |
-| `2023.03 ~ 2024.02` | **강원대학교 네트워크 매니지먼트 연구실** · 학생 연구원 (Full-Time) | 분산 환경 네트워크 침입 탐지 연구, 실행 파일 OSS 분석 연구 (기업 과제) |
-| `2020.03 ~ 2023.02` | **강원대학교 네트워크 매니지먼트 연구실** · 인턴, 학부 연구생 | 딥러닝 기반 네트워크 침입 탐지 모델 연구, 불균형 데이터 문제 해결을 위한 샘플링 기법 연구 |
+| <code>2025.03&nbsp;~&nbsp;현재</code> | **THEPICT** · 백엔드 개발자 | 백엔드 서버 개발 및 운영 |
+| <code>2024.09&nbsp;~&nbsp;2024.12</code> | **프로그래머스 데브코스** · 수강생 | 클라우드 기반 백엔드 개발자 1기 수료, Spring Boot 기반 백엔드 개발 학습 |
+| <code>2023.03&nbsp;~&nbsp;2024.02</code> | **강원대학교 네트워크 매니지먼트 연구실** · 학생 연구원 (Full-Time) | 분산 환경 네트워크 침입 탐지 연구, 실행 파일 OSS 분석 연구 (기업 과제) |
+| <code>2020.03&nbsp;~&nbsp;2023.02</code> | **강원대학교 네트워크 매니지먼트 연구실** · 인턴, 학부 연구생 | 딥러닝 기반 네트워크 침입 탐지 모델 연구, 불균형 데이터 문제 해결을 위한 샘플링 기법 연구 |
 
 ## `$ ls projects/`
 
 | 프로젝트 | 설명 | 기술 | 기간 |
 | --- | --- | --- | --- |
-| **[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)**<br><sub>데브코스 팀 프로젝트</sub> | 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공 | Java · Spring Boot · JPA · MySQL · Redis | `2024.09 ~ 2024.10` |
-| **[OSS 분석 및 저작권 준수 시스템 연구](https://github.com/leebs0521/codedb)**<br><sub>기업 과제 (래브라도랩스)</sub> | PE·ELF·Mach-O 실행 파일에서 사용된 OSS 분석, Tree-sitter로 함수·클래스 데이터 수집 | Go · Python · Tree-sitter | `2023.08 ~ 2023.12` |
-| **[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/Sanhak_project)**<br><sub>산학 프로젝트 (더존비즈온)</sub> | STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송 | Python · Django · JavaScript | `2022.03 ~ 2022.08` |
-| **[강원대 정보 알리미 챗봇 (알려두리)](https://github.com/leebs0521/AI_TeamProject)**<br><sub>교내 동계 AI 부트캠프</sub> | 워드 임베딩과 인텐트·엔티티 식별 모델 기반 교내 정보 챗봇 웹 서비스 | Python · Kochat · Flask | `2022.01 ~ 2022.02` |
+| **[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)**<br><sub>데브코스 팀 프로젝트</sub> | 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공 | Java · Spring Boot · JPA · MySQL · Redis | <code>2024.09&nbsp;~&nbsp;2024.10</code> |
+| **[OSS 분석 및 저작권 준수 시스템 연구](https://github.com/leebs0521/codedb)**<br><sub>기업 과제 (래브라도랩스)</sub> | PE·ELF·Mach-O 실행 파일에서 사용된 OSS 분석, Tree-sitter로 함수·클래스 데이터 수집 | Go · Python · Tree-sitter | <code>2023.08&nbsp;~&nbsp;2023.12</code> |
+| **[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/Sanhak_project)**<br><sub>산학 프로젝트 (더존비즈온)</sub> | STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송 | Python · Django · JavaScript | <code>2022.03&nbsp;~&nbsp;2022.08</code> |
+| **[강원대 정보 알리미 챗봇 (알려두리)](https://github.com/leebs0521/AI_TeamProject)**<br><sub>교내 동계 AI 부트캠프</sub> | 워드 임베딩과 인텐트·엔티티 식별 모델 기반 교내 정보 챗봇 웹 서비스 | Python · Kochat · Flask | <code>2022.01&nbsp;~&nbsp;2022.02</code> |
 
 ## `$ ls more/`
 
