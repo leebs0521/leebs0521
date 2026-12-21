@@ -1,5 +1,10 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282A36,100:44475A&height=180&text=Welcome%20to%20My%20GitHub!👋&animation=fadeIn&fontColor=BD93F9&fontSize=50" />
+
+  <p><b>Backend Developer @ THEPICT</b></p>
+  <p>
+    <a href="https://leebs0521.tistory.com/"><img src="https://img.shields.io/badge/Tistory-282A36?style=for-the-badge&logo=tistory&logoColor=FFB86C"></a> <a href="mailto:leebs0521@gmail.com"><img src="https://img.shields.io/badge/Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6"></a>
+  </p>
 </div>
 
 ## 👋 About Me
@@ -10,6 +15,10 @@
 - 🎓 강원대학교 컴퓨터과학과를 졸업했습니다. (2017.03 ~ 2023.02, 학점 4.21 / 4.5)
 - 🔬 강원대학교 네트워크 매니지먼트 연구실에서 딥러닝 기반 네트워크 침입 탐지(NIDS)를 연구했습니다.
 - 💡 문제를 끝까지 파고들고, 함께 일하는 사람이 읽기 쉬운 코드를 고민합니다.
+
+## 🛠 Tech Stack
+
+<img src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=FFB86C"> <img src="https://img.shields.io/badge/Spring%20Boot-282A36?style=for-the-badge&logo=springboot&logoColor=50FA7B"> <img src="https://img.shields.io/badge/JPA-282A36?style=for-the-badge&logo=hibernate&logoColor=F1FA8C"> <img src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=8BE9FD"> <img src="https://img.shields.io/badge/Redis-282A36?style=for-the-badge&logo=redis&logoColor=FF5555"> <img src="https://img.shields.io/badge/NCP-282A36?style=for-the-badge&logo=naver&logoColor=BD93F9"> <img src="https://img.shields.io/badge/Docker-282A36?style=for-the-badge&logo=docker&logoColor=FF79C6">
 
 ## 💼 Experience
 
@@ -27,10 +36,6 @@
 - 인턴, 학부 연구생 · 2020.03 ~ 2023.02
   - 딥러닝 기반 네트워크 침입 탐지 모델 연구
   - 불균형 데이터 문제 해결을 위한 샘플링 기법 연구
-
-## 🛠 Tech Stack
-
-<img src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=FFB86C"> <img src="https://img.shields.io/badge/Spring%20Boot-282A36?style=for-the-badge&logo=springboot&logoColor=50FA7B"> <img src="https://img.shields.io/badge/JPA-282A36?style=for-the-badge&logo=hibernate&logoColor=F1FA8C"> <img src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=8BE9FD"> <img src="https://img.shields.io/badge/Redis-282A36?style=for-the-badge&logo=redis&logoColor=FF5555"> <img src="https://img.shields.io/badge/NCP-282A36?style=for-the-badge&logo=naver&logoColor=BD93F9"> <img src="https://img.shields.io/badge/Docker-282A36?style=for-the-badge&logo=docker&logoColor=FF79C6">
 
 ## 🚀 Projects
 
@@ -75,10 +80,13 @@
 
 ## 🙌 Activities
 
+<details>
+<summary>Teaching Assistant 3회 · SW 학습 공동체 멘토 2회 · 네트워크 보안 동아리</summary>
+
+<br>
+
 - **Teaching Assistant (3회)** · 고급파이썬 프로그래밍, C프로그래밍, 한국수력원자력 대상 빅데이터 활용(AI) 실용화 과정 (2023)
 - **SW 학습 공동체 멘토 (2회)** · 신입생 대상 C언어 멘토링 (2021)
 - **네트워크 보안 동아리 네리프(Neriff)** · 네트워크 기초와 Wireshark 패킷 분석 (2017)
 
-## 📫 Contact
-
-<a href="https://leebs0521.tistory.com/"><img src="https://img.shields.io/badge/Tistory-282A36?style=for-the-badge&logo=tistory&logoColor=FFB86C"></a> <a href="mailto:leebs0521@gmail.com"><img src="https://img.shields.io/badge/Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6"></a>
+</details>
