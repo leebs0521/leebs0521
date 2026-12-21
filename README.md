@@ -70,9 +70,3 @@
 - **네트워크 보안 동아리 네리프(Neriff)** · 네트워크 기초와 Wireshark 패킷 분석 (2017)
 
 </details>
-
-## `$ git log --stat`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true&hide_rank=true&hide=stars,contribs,commits&show=prs_merged,prs_merged_percentage" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" />
-</div>
