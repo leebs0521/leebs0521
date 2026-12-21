@@ -1,19 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=600&color=50FA7B&background=282A36&center=true&multiline=true&repeat=false&width=640&height=65&lines=leebs0521%40github%3A~%24+whoami;Beom-Su+Lee+%C2%B7+Backend+Developer+%40+THEPICT" alt="leebs0521@github:~$ whoami — Beom-Su Lee · Backend Developer @ THEPICT" />
+  <img src="./assets/terminal.svg" width="760" alt="leebs0521@github:~$ whoami — Beom-Su Lee(이범수) · Backend Developer @ THEPICT · 강원대학교 컴퓨터과학과 · 딥러닝 기반 네트워크 침입 탐지(NIDS) 연구 · Java, Spring Boot, JPA, MySQL, Redis, Docker, NCP" />
 
   <p>
     <a href="https://leebs0521.tistory.com/"><img src="https://img.shields.io/badge/Tistory-282A36?style=for-the-badge&logo=tistory&logoColor=FFB86C"></a> <a href="mailto:leebs0521@gmail.com"><img src="https://img.shields.io/badge/Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6"></a>
   </p>
 </div>
-
-## `$ whoami`
-
-안녕하세요, 백엔드 개발자 <b>이범수(Beom-Su Lee)</b>입니다.
-
-- 🏢 **THEPICT**에서 백엔드 개발자로 일하고 있습니다.
-- 🎓 강원대학교 컴퓨터과학과를 졸업했습니다. (2017.03 ~ 2023.02, 학점 4.21 / 4.5)
-- 🔬 강원대학교 네트워크 매니지먼트 연구실에서 딥러닝 기반 네트워크 침입 탐지(NIDS)를 연구했습니다.
-- 💡 문제를 끝까지 파고들고, 함께 일하는 사람이 읽기 쉬운 코드를 고민합니다.
 
 ## `$ ls tech-stack/`
 
@@ -22,7 +13,7 @@
 ## `$ git log --stat`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true&hide_rank=true" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true&hide_rank=true" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" />
 </div>
 
 ## `$ cat experience.log`
