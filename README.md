@@ -1,13 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282A36,100:44475A&height=180&text=Welcome%20to%20My%20GitHub!👋&animation=fadeIn&fontColor=BD93F9&fontSize=50" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=600&color=50FA7B&background=282A36&center=true&multiline=true&repeat=false&width=640&height=65&lines=leebs0521%40github%3A~%24+whoami;Beom-Su+Lee+%C2%B7+Backend+Developer+%40+THEPICT" alt="leebs0521@github:~$ whoami — Beom-Su Lee · Backend Developer @ THEPICT" />
 
-  <p><b>Backend Developer @ THEPICT</b></p>
   <p>
     <a href="https://leebs0521.tistory.com/"><img src="https://img.shields.io/badge/Tistory-282A36?style=for-the-badge&logo=tistory&logoColor=FFB86C"></a> <a href="mailto:leebs0521@gmail.com"><img src="https://img.shields.io/badge/Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6"></a>
   </p>
 </div>
 
-## 👋 About Me
+## `$ whoami`
 
 안녕하세요, 백엔드 개발자 <b>이범수(Beom-Su Lee)</b>입니다.
 
@@ -16,11 +15,11 @@
 - 🔬 강원대학교 네트워크 매니지먼트 연구실에서 딥러닝 기반 네트워크 침입 탐지(NIDS)를 연구했습니다.
 - 💡 문제를 끝까지 파고들고, 함께 일하는 사람이 읽기 쉬운 코드를 고민합니다.
 
-## 🛠 Tech Stack
+## `$ ls tech-stack/`
 
 <img src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=FFB86C"> <img src="https://img.shields.io/badge/Spring%20Boot-282A36?style=for-the-badge&logo=springboot&logoColor=50FA7B"> <img src="https://img.shields.io/badge/JPA-282A36?style=for-the-badge&logo=hibernate&logoColor=F1FA8C"> <img src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=8BE9FD"> <img src="https://img.shields.io/badge/Redis-282A36?style=for-the-badge&logo=redis&logoColor=FF5555"> <img src="https://img.shields.io/badge/NCP-282A36?style=for-the-badge&logo=naver&logoColor=BD93F9"> <img src="https://img.shields.io/badge/Docker-282A36?style=for-the-badge&logo=docker&logoColor=FF79C6">
 
-## 💼 Experience
+## `$ cat experience.log`
 
 **THEPICT** · 백엔드 개발자 `2025.03 ~ 현재`
 - 백엔드 서버 개발 및 운영
@@ -37,7 +36,7 @@
   - 딥러닝 기반 네트워크 침입 탐지 모델 연구
   - 불균형 데이터 문제 해결을 위한 샘플링 기법 연구
 
-## 🚀 Projects
+## `$ ls projects/`
 
 **[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)** · 데브코스 팀 프로젝트 `2024.09 ~ 2024.10`
 - 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공
@@ -51,14 +50,14 @@
 **강원대 정보 알리미 챗봇 (알려두리)** · 교내 동계 AI 부트캠프 `2022.01 ~ 2022.02`
 - 워드 임베딩과 인텐트·엔티티 식별 모델 기반 교내 정보 챗봇 웹 서비스
 
-## 🏆 Awards & Certifications
+## `$ cat awards.txt`
 
 - **우수 논문상** · 통신망운용관리 학술대회 (2023)
 - **우수상 (개인)** · 교내 동계 AI 부트캠프 (2022)
 - **우수상 (팀)** · 교내 동계 AI 부트캠프, "강원대 정보 알리미 챗봇" (2022)
 - **정보처리기사** (2022)
 
-## 📝 Publications
+## `$ cat publications.bib`
 
 <details>
 <summary>해외 학술대회 2편 · 국내 학술대회 2편 · 국내 저널 1편</summary>
@@ -78,7 +77,7 @@
 
 </details>
 
-## 🙌 Activities
+## `$ cat activities.txt`
 
 <details>
 <summary>Teaching Assistant 3회 · SW 학습 공동체 멘토 2회 · 네트워크 보안 동아리</summary>
