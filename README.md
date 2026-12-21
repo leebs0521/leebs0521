@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="./assets/terminal.svg" width="760" alt="leebs0521@github:~$ whoami — Beom-Su Lee(이범수) · Backend Developer @ THEPICT · 강원대학교 컴퓨터과학과 · 딥러닝 기반 네트워크 침입 탐지(NIDS) 연구 · Java, Spring Boot, JPA, MySQL, Redis, Docker, NCP" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+    <img src="./assets/terminal.svg" width="760" alt="leebs0521@github:~$ whoami — Beom-Su Lee(이범수) · Backend Developer @ THEPICT · 강원대학교 컴퓨터과학과 · 딥러닝 기반 네트워크 침입 탐지(NIDS) 연구 · Java, Spring Boot, JPA, MySQL, Redis, Docker, NCP" />
+  </picture>
 
   <p>
     <a href="https://leebs0521.tistory.com/"><img src="https://img.shields.io/badge/Tistory-282A36?style=for-the-badge&logo=tistory&logoColor=FFB86C"></a> <a href="mailto:leebs0521@gmail.com"><img src="https://img.shields.io/badge/Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6"></a>
   </p>
 </div>
 
-## `$ ls tech-stack/`
-
-<img src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=FFB86C"> <img src="https://img.shields.io/badge/Spring%20Boot-282A36?style=for-the-badge&logo=springboot&logoColor=50FA7B"> <img src="https://img.shields.io/badge/JPA-282A36?style=for-the-badge&logo=hibernate&logoColor=F1FA8C"> <img src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=8BE9FD"> <img src="https://img.shields.io/badge/Redis-282A36?style=for-the-badge&logo=redis&logoColor=FF5555"> <img src="https://img.shields.io/badge/NCP-282A36?style=for-the-badge&logo=naver&logoColor=BD93F9"> <img src="https://img.shields.io/badge/Docker-282A36?style=for-the-badge&logo=docker&logoColor=FF79C6">
-
 ## `$ git log --stat`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true&hide_rank=true" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true&hide_rank=true&hide=stars,contribs,commits&show=prs_merged,prs_merged_percentage" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" />
 </div>
 
 ## `$ cat experience.log`
@@ -38,21 +38,28 @@
 **[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)** · 데브코스 팀 프로젝트 `2024.09 ~ 2024.10`
 - 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공
 
-**OSS 분석 및 저작권 준수 시스템 연구** · 기업 과제 (래브라도랩스) `2023.08 ~ 2023.12`
+**[OSS 분석 및 저작권 준수 시스템 연구](https://github.com/leebs0521/codedb)** · 기업 과제 (래브라도랩스) `2023.08 ~ 2023.12`
 - PE·ELF·Mach-O 실행 파일에서 사용된 OSS 분석, Tree-sitter로 함수·클래스 데이터 수집
 
-**음성 데이터 라벨링 분석 도구** · 산학 프로젝트 (더존비즈온) `2022.03 ~ 2022.08`
+**[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/Sanhak_project)** · 산학 프로젝트 (더존비즈온) `2022.03 ~ 2022.08`
 - STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송
 
-**강원대 정보 알리미 챗봇 (알려두리)** · 교내 동계 AI 부트캠프 `2022.01 ~ 2022.02`
+**[강원대 정보 알리미 챗봇 (알려두리)](https://github.com/leebs0521/AI_TeamProject)** · 교내 동계 AI 부트캠프 `2022.01 ~ 2022.02`
 - 워드 임베딩과 인텐트·엔티티 식별 모델 기반 교내 정보 챗봇 웹 서비스
 
 ## `$ cat awards.txt`
+
+<details>
+<summary>우수 논문상 · 우수상 2회 · 정보처리기사</summary>
+
+<br>
 
 - **우수 논문상** · 통신망운용관리 학술대회 (2023)
 - **우수상 (개인)** · 교내 동계 AI 부트캠프 (2022)
 - **우수상 (팀)** · 교내 동계 AI 부트캠프, "강원대 정보 알리미 챗봇" (2022)
 - **정보처리기사** (2022)
+
+</details>
 
 ## `$ cat publications.bib`
 

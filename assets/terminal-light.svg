@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" role="img" aria-labelledby="title desc">
+  <title id="title">leebs0521@github:~$ whoami</title>
+  <desc id="desc">Beom-Su Lee (이범수). Role: Backend Developer. Company: THEPICT, since 2025.03. Education: Computer Science, Kangwon National University, GPA 4.21 / 4.5. Research: deep learning based network intrusion detection (NIDS). Stack: Java, Spring Boot, JPA, MySQL, Redis, Docker, NCP. Blog: leebs0521.tistory.com.</desc>
+  <style>
+    text { white-space: pre; }
+    .fg { fill: #1f1f1f; }
+    .comment { fill: #6c664b; }
+    .green { fill: #14710a; }
+    .purple { fill: #644ac9; }
+    .pink { fill: #a3144d; }
+    .cyan { fill: #036a96; }
+    .yellow { fill: #846e15; }
+    .bold { font-weight: 700; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="759" height="329" rx="10" fill="#fffbeb" stroke="#cfcfde"/>
+  <path d="M1 10a9 9 0 0 1 9-9h740a9 9 0 0 1 9 9v26H1z" fill="#efe9d3"/>
+  <circle cx="22" cy="18" r="6" fill="#cb3a2a"/>
+  <circle cx="42" cy="18" r="6" fill="#846e15"/>
+  <circle cx="62" cy="18" r="6" fill="#14710a"/>
+  <text x="380" y="23" text-anchor="middle" class="comment" font-size="13">leebs0521@github: ~</text>
+
+  <text x="24" y="68" class="fg"><tspan class="green">leebs0521@github</tspan>:<tspan class="purple">~</tspan>$ whoami</text>
+  <text x="24" y="94" class="fg bold">Beom-Su Lee <tspan class="comment">(이범수)</tspan></text>
+
+  <text x="24" y="128" class="pink">Role</text>
+  <text x="130" y="128" class="fg">Backend Developer</text>
+  <text x="24" y="152" class="pink">Company</text>
+  <text x="130" y="152" class="fg">THEPICT <tspan class="comment">(2025.03 ~)</tspan></text>
+  <text x="24" y="176" class="pink">Education</text>
+  <text x="130" y="176" class="fg">Computer Science, Kangwon National Univ. <tspan class="comment">(GPA 4.21 / 4.5)</tspan></text>
+  <text x="24" y="200" class="pink">Research</text>
+  <text x="130" y="200" class="fg">Deep learning based network intrusion detection <tspan class="comment">(NIDS)</tspan></text>
+  <text x="24" y="224" class="pink">Stack</text>
+  <text x="130" y="224" class="yellow">Java<tspan class="comment"> · </tspan>Spring Boot<tspan class="comment"> · </tspan>JPA<tspan class="comment"> · </tspan>MySQL<tspan class="comment"> · </tspan>Redis<tspan class="comment"> · </tspan>Docker<tspan class="comment"> · </tspan>NCP</text>
+  <text x="24" y="248" class="pink">Blog</text>
+  <text x="130" y="248" class="cyan">leebs0521.tistory.com</text>
+
+  <text x="24" y="278" class="comment"># 문제를 끝까지 파고들고, 함께 일하는 사람이 읽기 쉬운 코드를 고민합니다.</text>
+  <text x="24" y="306" class="fg"><tspan class="green">leebs0521@github</tspan>:<tspan class="purple">~</tspan>$ <tspan class="cursor">█</tspan></text>
+</svg>
