@@ -23,6 +23,7 @@
 
 | 프로젝트 | 설명 | 기술 | 기간 |
 | --- | --- | --- | --- |
+| **[손모아 (SOMEMORE)](https://github.com/prgrms-web-devcourse-final-project/WEB1_1_Bongdari_BE)**<br><sub>데브코스 최종 프로젝트</sub> | 도움이 필요한 현장의 기관과 자원봉사자를 연결하는 봉사 활동 중계 플랫폼 | Java · Spring Boot · JPA · QueryDSL · MySQL · Redis | <code>2024.11&nbsp;~&nbsp;2025.02</code> |
 | **[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)**<br><sub>데브코스 팀 프로젝트</sub> | 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공 | Java · Spring Boot · JPA · MySQL · Redis | <code>2024.09&nbsp;~&nbsp;2024.10</code> |
 | **[OSS 분석 및 저작권 준수 시스템 연구](https://github.com/leebs0521/codedb)**<br><sub>기업 과제 (래브라도랩스)</sub> | PE·ELF·Mach-O 실행 파일에서 사용된 OSS 분석, Tree-sitter로 함수·클래스 데이터 수집 | Go · Python · Tree-sitter | <code>2023.08&nbsp;~&nbsp;2023.12</code> |
 | **[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/stt-labeling-tool)**<br><sub>산학 프로젝트 (더존비즈온)</sub> | STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송 | Python · Django · JavaScript | <code>2022.03&nbsp;~&nbsp;2022.08</code> |
