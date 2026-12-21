@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:74C0FC,100:63E6BE&height=180&text=Welcome%20to%20My%20GitHub!👋&animation=fadeIn&fontColor=ffffff&fontSize=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282A36,100:44475A&height=180&text=Welcome%20to%20My%20GitHub!👋&animation=fadeIn&fontColor=BD93F9&fontSize=50" />
 </div>
 
 ## 👋 About Me
@@ -30,7 +30,7 @@
 
 ## 🛠 Tech Stack
 
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"> <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"> <img src="https://img.shields.io/badge/NCP-03C75A?style=for-the-badge&logo=naver&logoColor=white"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=FFB86C"> <img src="https://img.shields.io/badge/Spring%20Boot-282A36?style=for-the-badge&logo=springboot&logoColor=50FA7B"> <img src="https://img.shields.io/badge/JPA-282A36?style=for-the-badge&logo=hibernate&logoColor=F1FA8C"> <img src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=8BE9FD"> <img src="https://img.shields.io/badge/Redis-282A36?style=for-the-badge&logo=redis&logoColor=FF5555"> <img src="https://img.shields.io/badge/NCP-282A36?style=for-the-badge&logo=naver&logoColor=BD93F9"> <img src="https://img.shields.io/badge/Docker-282A36?style=for-the-badge&logo=docker&logoColor=FF79C6">
 
 ## 🚀 Projects
 
@@ -81,4 +81,4 @@
 
 ## 📫 Contact
 
-<a href="https://leebs0521.tistory.com/"><img src="https://img.shields.io/badge/Tistory-555555?style=for-the-badge&logo=tistory&logoColor=white"></a> <a href="mailto:leebs0521@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://leebs0521.tistory.com/"><img src="https://img.shields.io/badge/Tistory-282A36?style=for-the-badge&logo=tistory&logoColor=FFB86C"></a> <a href="mailto:leebs0521@gmail.com"><img src="https://img.shields.io/badge/Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=FF79C6"></a>
