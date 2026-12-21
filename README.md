@@ -10,47 +10,28 @@
   </p>
 </div>
 
-## `$ git log --stat`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true&hide_rank=true&hide=stars,contribs,commits&show=prs_merged,prs_merged_percentage" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" />
-</div>
-
 ## `$ cat experience.log`
 
-**THEPICT** · 백엔드 개발자 `2025.03 ~ 현재`
-- 백엔드 서버 개발 및 운영
-
-**프로그래머스 데브코스** · 수강생 `2024.09 ~ 2024.12`
-- 클라우드 기반 백엔드 개발자 1기 수료
-- Spring Boot 기반 백엔드 개발 학습
-
-**강원대학교 네트워크 매니지먼트 연구실** · 인턴 → 학생 연구원 `2020.03 ~ 2024.02`
-- 학생 연구원 (Full-Time) · 2023.03 ~ 2024.02
-  - 분산 환경 네트워크 침입 탐지 연구
-  - 실행 파일 OSS 분석 연구 (기업 과제)
-- 인턴, 학부 연구생 · 2020.03 ~ 2023.02
-  - 딥러닝 기반 네트워크 침입 탐지 모델 연구
-  - 불균형 데이터 문제 해결을 위한 샘플링 기법 연구
+| 기간 | 소속 · 역할 | 내용 |
+| --- | --- | --- |
+| `2025.03 ~ 현재` | **THEPICT** · 백엔드 개발자 | 백엔드 서버 개발 및 운영 |
+| `2024.09 ~ 2024.12` | **프로그래머스 데브코스** · 수강생 | 클라우드 기반 백엔드 개발자 1기 수료, Spring Boot 기반 백엔드 개발 학습 |
+| `2023.03 ~ 2024.02` | **강원대학교 네트워크 매니지먼트 연구실** · 학생 연구원 (Full-Time) | 분산 환경 네트워크 침입 탐지 연구, 실행 파일 OSS 분석 연구 (기업 과제) |
+| `2020.03 ~ 2023.02` | **강원대학교 네트워크 매니지먼트 연구실** · 인턴, 학부 연구생 | 딥러닝 기반 네트워크 침입 탐지 모델 연구, 불균형 데이터 문제 해결을 위한 샘플링 기법 연구 |
 
 ## `$ ls projects/`
 
-**[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)** · 데브코스 팀 프로젝트 `2024.09 ~ 2024.10`
-- 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공
+| 프로젝트 | 설명 | 기술 | 기간 |
+| --- | --- | --- | --- |
+| **[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)**<br><sub>데브코스 팀 프로젝트</sub> | 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공 | Java · Spring Boot · JPA · MySQL · Redis | `2024.09 ~ 2024.10` |
+| **[OSS 분석 및 저작권 준수 시스템 연구](https://github.com/leebs0521/codedb)**<br><sub>기업 과제 (래브라도랩스)</sub> | PE·ELF·Mach-O 실행 파일에서 사용된 OSS 분석, Tree-sitter로 함수·클래스 데이터 수집 | Go · Python · Tree-sitter | `2023.08 ~ 2023.12` |
+| **[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/Sanhak_project)**<br><sub>산학 프로젝트 (더존비즈온)</sub> | STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송 | Python · Django · JavaScript | `2022.03 ~ 2022.08` |
+| **[강원대 정보 알리미 챗봇 (알려두리)](https://github.com/leebs0521/AI_TeamProject)**<br><sub>교내 동계 AI 부트캠프</sub> | 워드 임베딩과 인텐트·엔티티 식별 모델 기반 교내 정보 챗봇 웹 서비스 | Python · Kochat · Flask | `2022.01 ~ 2022.02` |
 
-**[OSS 분석 및 저작권 준수 시스템 연구](https://github.com/leebs0521/codedb)** · 기업 과제 (래브라도랩스) `2023.08 ~ 2023.12`
-- PE·ELF·Mach-O 실행 파일에서 사용된 OSS 분석, Tree-sitter로 함수·클래스 데이터 수집
-
-**[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/Sanhak_project)** · 산학 프로젝트 (더존비즈온) `2022.03 ~ 2022.08`
-- STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송
-
-**[강원대 정보 알리미 챗봇 (알려두리)](https://github.com/leebs0521/AI_TeamProject)** · 교내 동계 AI 부트캠프 `2022.01 ~ 2022.02`
-- 워드 임베딩과 인텐트·엔티티 식별 모델 기반 교내 정보 챗봇 웹 서비스
-
-## `$ cat awards.txt`
+## `$ ls more/`
 
 <details>
-<summary>우수 논문상 · 우수상 2회 · 정보처리기사</summary>
+<summary><b>Awards</b> · 우수 논문상 · 우수상 2회 · 정보처리기사</summary>
 
 <br>
 
@@ -61,10 +42,8 @@
 
 </details>
 
-## `$ cat publications.bib`
-
 <details>
-<summary>해외 학술대회 2편 · 국내 학술대회 2편 · 국내 저널 1편</summary>
+<summary><b>Publications</b> · 해외 학술대회 2편 · 국내 학술대회 2편 · 국내 저널 1편</summary>
 
 <br>
 
@@ -81,10 +60,8 @@
 
 </details>
 
-## `$ cat activities.txt`
-
 <details>
-<summary>Teaching Assistant 3회 · SW 학습 공동체 멘토 2회 · 네트워크 보안 동아리</summary>
+<summary><b>Activities</b> · Teaching Assistant 3회 · SW 학습 공동체 멘토 2회 · 네트워크 보안 동아리</summary>
 
 <br>
 
@@ -93,3 +70,9 @@
 - **네트워크 보안 동아리 네리프(Neriff)** · 네트워크 기초와 Wireshark 패킷 분석 (2017)
 
 </details>
+
+## `$ git log --stat`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true&hide_rank=true&hide=stars,contribs,commits&show=prs_merged,prs_merged_percentage" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" />
+</div>
