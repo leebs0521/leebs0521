@@ -25,7 +25,7 @@
 | --- | --- | --- | --- |
 | **[DevConnect](https://github.com/prgrms-be-devcourse/NBE1_2_Team8)**<br><sub>데브코스 팀 프로젝트</sub> | 팀 프로젝트·스터디 모집 커뮤니티, 사람인 API 기반 개발자 채용공고 제공 | Java · Spring Boot · JPA · MySQL · Redis | <code>2024.09&nbsp;~&nbsp;2024.10</code> |
 | **[OSS 분석 및 저작권 준수 시스템 연구](https://github.com/leebs0521/codedb)**<br><sub>기업 과제 (래브라도랩스)</sub> | PE·ELF·Mach-O 실행 파일에서 사용된 OSS 분석, Tree-sitter로 함수·클래스 데이터 수집 | Go · Python · Tree-sitter | <code>2023.08&nbsp;~&nbsp;2023.12</code> |
-| **[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/Sanhak_project)**<br><sub>산학 프로젝트 (더존비즈온)</sub> | STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송 | Python · Django · JavaScript | <code>2022.03&nbsp;~&nbsp;2022.08</code> |
+| **[음성 데이터 라벨링 분석 도구](https://github.com/leebs0521/stt-labeling-tool)**<br><sub>산학 프로젝트 (더존비즈온)</sub> | STT 모델 추가 학습용 라벨링 페이지, 결과를 비교·수정한 뒤 STT API 서버로 전송 | Python · Django · JavaScript | <code>2022.03&nbsp;~&nbsp;2022.08</code> |
 | **[강원대 정보 알리미 챗봇 (알려두리)](https://github.com/leebs0521/knu-info-chatbot)**<br><sub>교내 동계 AI 부트캠프</sub> | 워드 임베딩과 인텐트·엔티티 식별 모델 기반 교내 정보 챗봇 웹 서비스 | Python · Kochat · Flask | <code>2022.01&nbsp;~&nbsp;2022.02</code> |
 
 ## `$ ls more/`
