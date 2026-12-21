@@ -19,6 +19,12 @@
 
 <img src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=FFB86C"> <img src="https://img.shields.io/badge/Spring%20Boot-282A36?style=for-the-badge&logo=springboot&logoColor=50FA7B"> <img src="https://img.shields.io/badge/JPA-282A36?style=for-the-badge&logo=hibernate&logoColor=F1FA8C"> <img src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=8BE9FD"> <img src="https://img.shields.io/badge/Redis-282A36?style=for-the-badge&logo=redis&logoColor=FF5555"> <img src="https://img.shields.io/badge/NCP-282A36?style=for-the-badge&logo=naver&logoColor=BD93F9"> <img src="https://img.shields.io/badge/Docker-282A36?style=for-the-badge&logo=docker&logoColor=FF79C6">
 
+## `$ git log --stat`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leebs0521&theme=dracula&show_icons=true&hide_border=true" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leebs0521&theme=dracula&layout=compact&hide_border=true" alt="Top Languages" />
+</div>
+
 ## `$ cat experience.log`
 
 **THEPICT** · 백엔드 개발자 `2025.03 ~ 현재`
